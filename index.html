@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore — Ігри</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <a href="#" class="header__logo">GameStore</a>
+
+            <nav class="nav">
+                <a href="#home" class="nav__link">Головна</a>
+                <a href="#games" class="nav__link">Ігри</a>
+                <a href="#about" class="nav__link">Про нас</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main" id="home">
+        <section class="games" id="games">
+            <h1 class="games__title">Популярні ігри</h1>
+
+            <div class="games__grid">
+
+                <article class="game-card">
+                    <div class="game-card__image game-card__image--minecraft">
+                        <span class="game-card__badge">Популярне</span>
+                    </div>
+
+                    <div class="game-card__content">
+                        <h2 class="game-card__title">Minecraft</h2>
+                        <p class="game-card__description">
+                            Досліджуй світ, будуй споруди та виживай.
+                        </p>
+                        <span class="game-card__price">699 грн</span>
+                        <a href="#" class="game-card__button">Детальніше</a>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-card__image game-card__image--terraria">
+                        <span class="game-card__badge">Пригоди</span>
+                    </div>
+
+                    <div class="game-card__content">
+                        <h2 class="game-card__title">Terraria</h2>
+                        <p class="game-card__description">
+                            Вирушай у пригоди та відкривай нові світи.
+                        </p>
+                        <span class="game-card__price">199 грн</span>
+                        <a href="#" class="game-card__button">Детальніше</a>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-card__image game-card__image--rust">
+                        <span class="game-card__badge">Виживання</span>
+                    </div>
+
+                    <div class="game-card__content">
+                        <h2 class="game-card__title">
+                            Rust: Ultimate Survival Edition
+                        </h2>
+                        <p class="game-card__description">
+                            Виживай, збирай ресурси та захищай свою базу.
+                        </p>
+                        <span class="game-card__price">899 грн</span>
+                        <a href="#" class="game-card__button">Детальніше</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2 class="about__title">Про GameStore</h2>
+            <p class="about__text">
+                GameStore — навчальний проєкт для демонстрації
+                HTML5, CSS Flexbox, Grid та методології BEM.
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">
+            © 2026 GameStore. Навчальний проєкт.
+        </p>
+    </footer>
+
+</body>
+</html>

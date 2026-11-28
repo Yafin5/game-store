@@ -1,0 +1,261 @@
+
+/* General */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #1b2838;
+    color: #c7d5e0;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Header */
+
+.header {
+    background: #171a21;
+    padding: 22px 20px;
+    border-bottom: 1px solid #2a475e;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-width: 0;
+}
+
+.header__logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #66c0f4;
+    letter-spacing: 1px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    min-width: 0;
+}
+
+.nav__link {
+    color: #c7d5e0;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.nav__link:hover {
+    color: #66c0f4;
+}
+
+/* Main */
+
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Games */
+
+.games__title {
+    margin: 0 0 30px;
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.games__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Game card */
+
+.game-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background: #16202d;
+    border: 1px solid #2a475e;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.game-card:hover {
+    transform: translateY(-4px);
+    border-color: #66c0f4;
+}
+
+.game-card__image {
+    position: relative;
+    height: 190px;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Game backgrounds */
+
+.game-card__image--minecraft {
+    background-image:
+        linear-gradient(transparent, #16202d),
+        url("https://cdn.cloudflare.steamstatic.com/steam/apps/1672970/header.jpg");
+}
+
+.game-card__image--terraria {
+    background-image:
+        linear-gradient(transparent, #16202d),
+        url("https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg");
+}
+
+.game-card__image--rust {
+    background-image:
+        linear-gradient(transparent, #16202d),
+        url("https://cdn.cloudflare.steamstatic.com/steam/apps/252490/header.jpg");
+}
+
+.game-card__badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 6px 10px;
+    background: #66c0f4;
+    color: #171a21;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Card content */
+
+.game-card__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 20px;
+    min-width: 0;
+    flex: 1;
+}
+
+.game-card__title {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: normal;
+    overflow-wrap: anywhere;
+}
+
+.game-card__description {
+    margin: 0;
+    color: #8f98a0;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.game-card__price {
+    margin-top: auto;
+    color: #c7d5e0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Button */
+
+.game-card__button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(
+        to right,
+        #75b022,
+        #588a1b
+    );
+    color: #ffffff;
+    text-align: center;
+    font-size: 15px;
+    transition: background 0.2s;
+}
+
+.game-card__button:hover {
+    background: linear-gradient(
+        to right,
+        #8bc53f,
+        #6aa526
+    );
+}
+
+/* About */
+
+.about {
+    margin-top: 60px;
+    padding: 30px;
+    background: #16202d;
+    border: 1px solid #2a475e;
+}
+
+.about__title {
+    margin-top: 0;
+    color: #ffffff;
+    font-weight: normal;
+}
+
+.about__text {
+    color: #8f98a0;
+    line-height: 1.6;
+}
+
+/* Footer */
+
+.footer {
+    padding: 24px 20px;
+    background: #171a21;
+    border-top: 1px solid #2a475e;
+    text-align: center;
+}
+
+.footer__text {
+    margin: 0;
+    color: #8f98a0;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+    .games__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .header__container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .games__grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .games__title {
+        font-size: 25px;
+    }
+}
